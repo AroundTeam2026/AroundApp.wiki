@@ -49,7 +49,7 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 | Zineb Elbaakili | [@zaynab79i](https://github.com/zaynab79i) | Developer |
 | Ece Tosun | [@ecetos](https://github.com/ecetos) | Developer |
 | Yigit Yildiz | [@yeet-yildiz](https://github.com/yeet-yildiz) | Developer |
-| Ferit Hatip | [@yeet-yildiz](https://github.com/ferido1510) | Developer |
+| Ferit Hatip | [@ferido1510](https://github.com/ferido1510) | Developer |
 | Alisher Ortikov | [@mcpeblocker](https://github.com/mcpeblocker) | Developer |
 
 ## 🔗 Links
