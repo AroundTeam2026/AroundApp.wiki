@@ -10,8 +10,8 @@ Going out tends to default to the same few places, and newcomers to a city, like
 
 ## 📐 Design — Figma
 
-- **[Figma project – version "M1"](https://www.figma.com/design/yC84SMe4qfm0Kgi6J7kRRj/wireframes--first-draft?node-id=0-1&t=u9vmQpgdUfN1YAHC-1)**
-  Wireframes, mockups, and the links between mockup screens.
+- **[Figma project – version "M1"](https://www.figma.com/design/9pGpEFlBRBh49Ye6iesVF3/Around-App-Wireframes?version-id=2410652126012934418&node-id=95-19&t=yxMREPfpgeKiEY0F-0)**
+  Wireframes, mockups, and the links between mockup screens. Figma asks you to sign in to open a saved version; anyone with the link can view the file.
 
 ## 🏗️ Architecture
 
