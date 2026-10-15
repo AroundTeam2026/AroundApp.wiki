@@ -43,6 +43,8 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 
 Install it on an Android 9+ phone by opening the APK and allowing installs from your browser or file manager.
 
+**Creating a venue account:** on the "Create account" screen, fill in the email and both password fields first, then tap **"Signing up a business? Create a venue account"** instead of **Create account**. The venue link submits the same form, it doesn't open a separate one (to be reworked in S3, #245).
+
 ## 📋 Scrum
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8)**: user stories ordered by priority, with the most important at the top.
