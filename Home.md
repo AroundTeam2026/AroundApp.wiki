@@ -20,7 +20,7 @@ Going out tends to default to the same few places, and newcomers to a city, like
 Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s, ViewModels call repositories, and repositories talk to Firebase and Google services. After login, a role gate sends the user to one of two separate app shells, **Explorer** or **Venue**. Each shell has its own ViewModels, and repositories are split into Explorer-only, Venue-only and shared.
 
 - **Source file (draw.io):** [`docs/architecture/around-architecture-diagram-editable.drawio`](https://github.com/AroundTeam2026/AroundApp/blob/main/docs/architecture/around-architecture-diagram-editable.drawio)
-- **Last updated:** Sprint <N>
+- **Last updated:** Sprint 2
 
 | Layer | Components |
 |---|---|
