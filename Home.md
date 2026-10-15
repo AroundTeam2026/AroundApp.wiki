@@ -35,6 +35,14 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 - **Location (sensor):** `LocationRepository` reads the device's current location from the fused location provider. The explorer map uses it to frame nearby quests, and venue setup uses it to frame the venue's area.
 - **Offline:** Firestore's offline cache keeps quests and profiles readable. *Planned:* photo uploads for proofs and posts wait in a local WorkManager queue and sync when the connection returns.
 - **Server-side logic (planned):** Cloud Functions run when Firestore or Storage data changes. They check GPS proofs, moderate images, award points and update rankings, so clients can't fake results.
+
+## 📱 APK — M1
+
+- **[GitHub Actions run with the M1 APK](https://github.com/AroundTeam2026/AroundApp/actions/runs/38728712871)**: the `around-v0.1.1` artifact, built from the `M1` branch. Downloading an artifact needs a GitHub account; unzip it to get the APK.
+- **[Release v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1)**: the same APK as a direct download, no account needed.
+
+Install it on an Android 9+ phone by opening the APK and allowing installs from your browser or file manager.
+
 ## 📋 Scrum
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/2)**: user stories ordered by priority, with the most important at the top.
@@ -56,4 +64,5 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 
 - [Repository](https://github.com/AroundTeam2026/AroundApp)
 - [CI / Actions](https://github.com/AroundTeam2026/AroundApp/actions)
+- [Releases (APKs)](https://github.com/AroundTeam2026/AroundApp/releases)
 - [SonarCloud](https://sonarcloud.io/project/overview?id=AroundTeam2026_AroundApp)
