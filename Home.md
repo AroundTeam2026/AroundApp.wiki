@@ -38,9 +38,7 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 ## 📋 Scrum
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/2)**: user stories ordered by priority, with the most important at the top.
-<!-- Commented out until S3 backlog is filled up.
-- **[Sprint Backlog – S3](<GITHUB_PROJECT_BOARD_SPRINT3_VIEW_LINK>)**: tasks broken down from user stories, each with an estimate, a priority, and an assignee.
--->
+- **[Sprint Backlog – S3](https://github.com/orgs/AroundTeam2026/projects/1/views/7)**: tasks broken down from user stories, each with an estimate, a priority, and an assignee.
 
 ## 👥 Team
 
