@@ -52,15 +52,25 @@ Install it on an Android 9+ phone by opening the APK and allowing installs from 
 
 ## 👥 Team
 
-| Name | GitHub | Role (this sprint) |
-|---|---|---|
-| Vali Gadayev | [@valigadayev-lgtm](https://github.com/valigadayev-lgtm) | Product Owner |
-| Jiayi Zhang | [@jiayizhngepfl](https://github.com/jiayizhngepfl) | Scrum Master |
-| Zineb Elbaakili | [@zaynab79i](https://github.com/zaynab79i) | Developer |
-| Ece Tosun | [@ecetos](https://github.com/ecetos) | Developer |
-| Yigit Yildiz | [@yeet-yildiz](https://github.com/yeet-yildiz) | Developer |
-| Ferit Hatip | [@ferido1510](https://github.com/ferido1510) | Developer |
-| Alisher Ortikov | [@mcpeblocker](https://github.com/mcpeblocker) | Developer |
+| Name | GitHub |
+|---|---|
+| Vali Gadayev | [@valigadayev-lgtm](https://github.com/valigadayev-lgtm) |
+| Jiayi Zhang | [@jiayizhngepfl](https://github.com/jiayizhngepfl) |
+| Zineb Elbaakili | [@zaynab79i](https://github.com/zaynab79i) |
+| Ece Tosun | [@ecetos](https://github.com/ecetos) |
+| Yigit Yildiz | [@yeet-yildiz](https://github.com/yeet-yildiz) |
+| Ferit Hatip | [@ferido1510](https://github.com/ferido1510) |
+| Alisher Ortikov | [@mcpeblocker](https://github.com/mcpeblocker) |
+
+### Scrum roles by sprint
+
+Each sprint, the previous Product Owner becomes Scrum Master and a new Product Owner is picked, volunteers first. Everyone else is a developer, and so are the PO and SM.
+
+| Sprint | Dates | Product Owner | Scrum Master |
+|---|---|---|---|
+| S1 | 2–9 Oct | Vali Gadayev | Jiayi Zhang |
+| S2 | 9–16 Oct | Ferit Hatip | Vali Gadayev |
+| S3 | 16–30 Oct | Alisher Ortikov | Ferit Hatip |
 
 ## 🔗 Links
 
