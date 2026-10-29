@@ -49,6 +49,7 @@ Install it on an Android 9+ phone by opening the APK and allowing installs from 
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8)**: user stories ordered by priority, with the most important at the top.
 - **[Sprint Backlog – S3](https://github.com/orgs/AroundTeam2026/projects/1/views/7)**: tasks broken down from user stories, each with an estimate, a priority, and an assignee.
+- **[User research](User-research)**: what venues and explorers told us, and what it changes in the plan.
 
 ## 👥 Team
 
