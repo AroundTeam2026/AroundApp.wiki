@@ -4,7 +4,7 @@
 
 Around turns local discovery into a game: venues post quests with rewards, and explorers find them on a live map, team up with companions and try completing the quests by visiting venues.
 
-Going out tends to default to the same few places, and newcomers to a city, like international students, have neither the local knowledge nor the friends to try somewhere new. Review apps keep pushing the already-popular venues, while small venues struggle to reach the people who are actually looking for something new. Around connects the two: venues (restaurants, cafés, bars) publish short quests tied to their premises, such as coming with a group of six or finding a character hidden in the venue, each with a reward only that venue can give. An explorer spots a quest on the live map, picks it up alone or teams up with companions, completes it on site with GPS check-in and photo proof, then claims the reward and climbs the city and friend leaderboards.
+Going out tends to default to the same few places, and newcomers to a city, like international students, have neither the local knowledge nor the friends to try somewhere new. Review apps keep pushing the already-popular venues, while small venues struggle to reach the people who are actually looking for something new. Around connects the two: venues (restaurants, cafés, bars) publish short quests tied to their premises, such as coming with a group of six or finding a character hidden in the venue, each with a reward only that venue can give. An explorer spots a quest on the live map, picks it up alone or with a party that friends join by code, completes it on site with a GPS check and a photo or answer as proof, and the venue approves the proof before the reward is given.
 
 ---
 
