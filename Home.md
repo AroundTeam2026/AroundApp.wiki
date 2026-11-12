@@ -42,14 +42,15 @@ In the diagram, solid boxes are built on `main` (end of Sprint 5), boxes with a 
 - **Offline:** Firestore's offline cache keeps data the app has already loaded, such as quests and the user's profile, readable. Actions that need the network, such as joining a party or sending a proof, show an offline error. *Later (moved to the Product Backlog in Sprint 5):* an offline banner, disabled actions and a WorkManager queue for photo uploads.
 - **Server-side logic (later):** Cloud Functions run when Firestore or Storage data changes. They check GPS proofs, moderate images, award points and update rankings, so clients can't fake results.
 
-## 📱 APK — M1
+## 📱 APK — M2
 
 - **[GitHub Actions run with the M1 APK](https://github.com/AroundTeam2026/AroundApp/actions/runs/38728712871)**: the `around-v0.1.1` artifact, built from the `M1` branch. Downloading an artifact needs a GitHub account; unzip it to get the APK.
 - **[Release v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1)**: the same APK as a direct download, no account needed.
 
 Install it on an Android 9+ phone by opening the APK and allowing installs from your browser or file manager.
 
-**Creating a venue account:** on the "Create account" screen, fill in the email and both password fields first, then tap **"Signing up a business? Create a venue account"** instead of **Create account**. The venue link submits the same form, it doesn't open a separate one (to be reworked in S3, #245).
+Earlier APKs: [M1, v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1)
+[all releases](https://github.com/AroundTeam2026/AroundApp/releases).
 
 ## 📋 Scrum
 
