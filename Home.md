@@ -44,14 +44,12 @@ In the diagram, solid boxes are built on `main` (end of Sprint 5), boxes with a 
 
 ## 📱 APK — M2
 
-- **[GitHub Actions run with the M1 APK](https://github.com/AroundTeam2026/AroundApp/actions/runs/38728712871)**: the `around-v0.1.1` artifact, built from the `M1` branch. Downloading an artifact needs a GitHub account; unzip it to get the APK.
-- **[Release v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1)**: the same APK as a direct download, no account needed.
+- **[GitHub Actions run with the M2 APK](https://github.com/AroundTeam2026/AroundApp/actions/runs/43302464032)**: the `around-v0.1.3` artifact, built from `main` at the end of Sprint 5. Downloading an artifact needs a GitHub account; unzip it to get the APK.
+- **[Release v0.1.3](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.3)**: the same APK as a direct download, no account needed.
 
-Install it on an Android 9+ phone by opening the APK and allowing installs from your browser or file manager.
+Install it on an Android 9+ phone by opening the APK and allowing installs from your browser or file manager. Registration asks whether you're signing up as an explorer or a venue.
 
-Earlier APKs: [M1, v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1)
-[all releases](https://github.com/AroundTeam2026/AroundApp/releases).
-
+Earlier APKs: [M1, v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1) · [all releases](https://github.com/AroundTeam2026/AroundApp/releases).
 ## 📋 Scrum
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8)**: user stories ordered by priority, with the most important at the top.
