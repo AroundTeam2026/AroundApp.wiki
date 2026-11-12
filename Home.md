@@ -52,7 +52,7 @@ Install it on an Android 9+ phone by opening the APK and allowing installs from 
 ## 📋 Scrum
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8)**: user stories ordered by priority, with the most important at the top.
-- **[Sprint Backlog – S3](https://github.com/orgs/AroundTeam2026/projects/1/views/7)**: tasks broken down from user stories, each with an estimate, a priority, and an assignee.
+- **[Sprint Backlog – S6](https://github.com/orgs/AroundTeam2026/projects/1/views/9)**: tasks broken down from user stories, each with an estimate, a priority, and an assignee.
 - **[User research](User-research)**: what venues and explorers told us, and what it changes in the plan.
 
 ## 👥 Team
@@ -76,6 +76,8 @@ Each sprint, the previous Product Owner becomes Scrum Master and a new Product O
 | S1 | 2–9 Oct | Vali Gadayev | Jiayi Zhang |
 | S2 | 9–16 Oct | Ferit Hatip | Vali Gadayev |
 | S3 | 16–30 Oct | Alisher Ortikov | Ferit Hatip |
+| S4 | 30 Oct - 06 Nov | Zineb El Baakili | Alisher Ortikov |
+| S5 | 06 - 13 Nov | Zineb El Baakili | Ferit Hatip |
 
 ## 🔗 Links
 
