@@ -10,19 +10,19 @@ Going out tends to default to the same few places, and newcomers to a city, like
 
 ## 📐 Design — Figma
 
-- **[Figma project – version "M1"](https://www.figma.com/design/9pGpEFlBRBh49Ye6iesVF3/Around-App-Wireframes?version-id=2410652126012934418&node-id=95-19&t=yxMREPfpgeKiEY0F-0)**
+- **[Figma project – version "M2"](https://www.figma.com/design/9pGpEFlBRBh49Ye6iesVF3/Around-App-Wireframes?version-id=2421036768538038388&node-id=0-1&p=f&t=3XYw7CgOc6cbwZRu-0)**
   Wireframes, mockups, and the links between mockup screens. Figma asks you to sign in to open a saved version; anyone with the link can view the file.
 
 ## 🏗️ Architecture
 
 ![Around architecture diagram](https://raw.githubusercontent.com/AroundTeam2026/AroundApp/main/docs/architecture/around-architecture-diagram.png)
 
-Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s, ViewModels call repositories, and repositories talk to Firebase, Google Play services and Android. After login, a role gate opens one of two apps, **Explorer** or **Venue**, each with its own bottom navigation and ViewModels. Repositories are grouped by feature area: Device, Account, Venues and quests, Reservations, and Completions. Each ViewModel lists the repositories it calls, with one arrow per area it depends on: blue from Explorer ViewModels, orange from Venue ViewModels, black from the shared ones.
+Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s, ViewModels call repositories, and repositories talk to Firebase, Google Play services and Android. Each repository is an interface with one implementation (Firestore, Firebase Auth, Cloud Storage or Android) and a fake for tests; Firebase lives only in the repositories. After login, a role gate opens one of two apps, **Explorer** or **Venue**, each with its own bottom navigation and ViewModels. Repositories are grouped by feature area: Device, Account, Venues and quests, Reservations, and Completions. Each ViewModel lists the repositories it calls, with one arrow per area it depends on: blue from Explorer ViewModels, orange from Venue ViewModels, black from the shared ones.
 
-In the diagram, solid boxes are built (end of Sprint 3), boxes with a dashed coloured outline are planned for Sprint 4 or in review, and grey dashed boxes are later backlog. PartyRepository and `party_user`, drawn as in review, were merged at the end of Sprint 3 ([#311](https://github.com/AroundTeam2026/AroundApp/pull/311), [#337](https://github.com/AroundTeam2026/AroundApp/pull/337)); the table below is up to date.
+In the diagram, solid boxes are built on `main` (end of Sprint 5), boxes with a dashed coloured outline are planned for Sprint 6, and grey dashed boxes are later backlog.
 
 - **Source file (draw.io):** [`docs/architecture/around-architecture-diagram-editable.drawio`](https://github.com/AroundTeam2026/AroundApp/blob/main/docs/architecture/around-architecture-diagram-editable.drawio)
-- **Last updated:** Sprint 3 ([#321](https://github.com/AroundTeam2026/AroundApp/pull/321))
+- **Last updated:** Sprint 5 ([#540](https://github.com/AroundTeam2026/AroundApp/pull/540))
 
 | Layer | Built | Sprint 6 (planned) | Later |
 |---|---|---|---|
