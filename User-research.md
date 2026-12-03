@@ -157,7 +157,3 @@ Votes were split evenly: 1 h, 6 h, 24 h and 3 days got 2 each.
 - **Today:** the other explorer gets a notification for each new message.
 - **Proposed:** tapping it should open the chat.
 - **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #737 (done), #738 (tapping opens the chat).
-
-## Still to do
-
-- Talk to at least 3 venues and 5 explorers (so far: 1 venue owner and 2 explorers interviewed, plus 4 answers to the visibility survey and 8 to the chat survey).
