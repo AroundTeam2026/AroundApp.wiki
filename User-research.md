@@ -20,7 +20,7 @@ The venue wants to decide how late a party may show up.
 - **Proposed:** a maximum lateness the venue sets on each quest, and a reservation status for a party that never came (expired or no-show).
 - **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** V21 (the venue sets the maximum lateness), V22 (a late party becomes a no-show) and E43 (the explorer sees how late they may arrive), all P1.
 
-## Explorers (gathered by [name], reported on 12 Nov 2026)
+## Explorers (gathered by Ece & Zaynab, reported on 12 Nov 2026)
 
 ### 1. Popular quests
 
