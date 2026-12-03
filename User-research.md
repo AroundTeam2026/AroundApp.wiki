@@ -62,6 +62,102 @@ When swiping through quests, the circle turns into an oval, which explorers foun
 - **Proposed:** keep the circle round during the swipe.
 - **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** to add.
 
+## Explorers: how long to stay visible (reported on 1 Dec 2026, #774)
+
+4 people outside the team answered the visibility survey. Their answers are in the [survey sheet](https://docs.google.com/spreadsheets/d/1LP73j9kyYA6_gTLxOoCkV07GJGho-KRETmx20IqF4LE/edit?gid=1856613948#gid=1856613948).
+
+### 1. Presets, plus a time of their own
+
+All 4 wanted a few preset durations plus a custom option. All 4 picked 30 min, 1 h and All day; 3 h and 2 h each got 3 of 4.
+
+- **Before:** the plan offered 1 h, 2 h or "until tonight".
+- **Today (done):** the "Meet explorers" card on Profile offers 30 min, 1 h, 3 h, All day and Custom, an end time the explorer picks. Custom covers 2 h.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #728 (ViewModel), #729 (card), #778 (Figma), all done.
+
+### 2. "Tonight" is vague
+
+3 of 4 expected "tonight" to end at midnight, and 2 found the word vague.
+
+- **Before:** "until tonight" was to end at 22:00.
+- **Today (done):** "All day" ends at midnight, and isn't offered from 23:00, when it would last an hour or less.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #728, #729, both done.
+
+### 3. "Until I turn it off"
+
+2 of 4 asked to stay visible until they turn it off.
+
+- **Today:** visibility always has an end time.
+- **Decided:** left out. The stored position is the one at the moment of choosing, so hours later it would show where the explorer was. All day, "+30 min" and the reminder cover the need.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** not planned.
+
+### 4. More time, and a warning before the end
+
+2 of 4 wanted to add time once visible, and 3 of 4 wanted a reminder before they disappear.
+
+- **Today:** the card has "+30 min" while visible (#728, #729, done). Nothing warns before visibility ends yet.
+- **Proposed:** a reminder 10 minutes before the end, and a notification while visible.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #779.
+
+### 5. Comfort and the maximum
+
+The form didn't ask how long people are comfortable being visible to strangers, so there is no answer on it.
+
+- **Today:** visibility can be set up to 24 h ahead (`MAX_PRESENCE_HOURS`, #772), so All day and Custom always fit.
+- **Proposed:** nothing yet, without answers on comfort.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #772 (done).
+
+## Explorers: chatting with another explorer (gathered by Ece, reported on 2 Dec 2026)
+
+8 people answered the chat survey, [Around: chatting with another explorer](https://docs.google.com/forms/d/e/1FAIpQLSeDK2yWnMV6yVFqjFA29KmCyLOqVxtOqUPR717WzVMmDbHfUw/viewform).
+
+### 1. How long a chat lasts
+
+Votes were split evenly: 1 h, 6 h, 24 h and 3 days got 2 each.
+
+- **Today:** a chat closes 24 h after it starts.
+- **Proposed:** keep 24 h, since no length was preferred.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #715, #724 (done).
+
+### 2. Extending a chat
+
+6 of 8 said either explorer should be able to extend a chat.
+
+- **Today:** once closed, the messages stay visible but nobody can write.
+- **Proposed:** an "Extend chat" option for either explorer, before the chat closes.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #820, #821 (Figma), #823 (button).
+
+### 3. A warning before it closes
+
+7 of 8 want a warning before a chat closes, mostly 1 h before.
+
+- **Today:** nothing warns before a chat closes.
+- **Proposed:** a reminder notification about 1 h before the chat closes.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** to add.
+
+### 4. Writing first to a stranger
+
+3 of 8 rated writing first to a stranger 1 or 2 out of 5.
+
+- **Today:** the empty chat says hi and until when the two can chat.
+- **Proposed:** to decide: e.g. a suggested first message, or showing the quests or interests the two share.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** to decide.
+
+### 5. "Explore quests"
+
+6 of 8 guessed that "Explore quests" opens the map to pick a quest together, which is what it does.
+
+- **Today:** the button opens the map.
+- **Proposed:** keep the label.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #734, #735 (done).
+
+### 6. A notification for new messages
+
+7 of 8 want a phone notification for a new message.
+
+- **Today:** the other explorer gets a notification for each new message.
+- **Proposed:** tapping it should open the chat.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #737 (done), #738 (tapping opens the chat).
+
 ## Still to do
 
-- Talk to at least 3 venues and 5 explorers (so far: 1 venue owner and 2 explorers).
+- Talk to at least 3 venues and 5 explorers (so far: 1 venue owner and 2 explorers interviewed, plus 4 answers to the visibility survey and 8 to the chat survey).
