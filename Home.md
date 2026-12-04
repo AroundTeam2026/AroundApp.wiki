@@ -34,7 +34,7 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 ### Notifications
 ![Registering the phone, sending notifications, and the permission prompt](https://raw.githubusercontent.com/AroundTeam2026/AroundApp/main/docs/architecture/around-architecture-notifications.png)
 
-- **Last updated:** Sprint 7 ([#713](https://github.com/AroundTeam2026/AroundApp/pull/713))
+- **Last updated:** Sprint 8 ([#891](https://github.com/AroundTeam2026/AroundApp/pull/891))
 
 **Key flows**
 
@@ -47,14 +47,14 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 - **Offline:** Firestore's offline cache keeps the data the app has loaded readable, and keeps writes made offline until the phone is back online. An offline banner shows over the tabs, and actions that need the server are disabled. A photo proof taken offline goes to `ProofUploadQueue`, and WorkManager uploads it once the phone is online, even after a restart. `RefusedWrites` and `RefusedQuestWrites` remember which of the writes made offline the rules refused, so the screens can say so.
 - **Server-side logic:** Cloud Functions in `functions/src` (europe-west1) run when a reservation or a completion changes. They notify the venue or the party through `sendToUser`, which sends a data message with FCM to each of the user's phones. *Later:* functions that check GPS proofs, moderate images, award points and update rankings.
 
-## 📱 APK — M2
+## 📱 APK — latest
 
-- **[GitHub Actions run with the M2 APK](https://github.com/AroundTeam2026/AroundApp/actions/runs/43302464032)**: the `around-v0.1.3` artifact, built from `main` at the end of Sprint 5. Downloading an artifact needs a GitHub account; unzip it to get the APK.
-- **[Release v0.1.3](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.3)**: the same APK as a direct download, no account needed.
+- **[Release v0.1.5](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.5)**: built from `main` at the end of Sprint 8, with the Friendship Finder, the explorer's quest history and the first-run pages. A direct download, no account needed.
+- **Use v0.1.5 or later:** since 3 Dec the server stamps a proof's time itself (#758), so earlier versions (v0.1.4, and the M2 APK v0.1.3) can no longer send proofs.
 
 Install it on an Android 9+ phone by opening the APK and allowing installs from your browser or file manager. Registration asks whether you're signing up as an explorer or a venue.
 
-Earlier APKs: [M1, v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1) · [all releases](https://github.com/AroundTeam2026/AroundApp/releases).
+Earlier APKs: [M2, v0.1.3](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.3) · [M1, v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1) · [all releases](https://github.com/AroundTeam2026/AroundApp/releases).
 ## 📋 Scrum
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8)**: user stories ordered by priority, with the most important at the top.
@@ -84,6 +84,9 @@ Each sprint, the previous Product Owner becomes Scrum Master and a new Product O
 | S3 | 16–30 Oct | Alisher Ortikov | Ferit Hatip |
 | S4 | 30 Oct - 06 Nov | Zineb El Baakili | Alisher Ortikov |
 | S5 | 06 - 13 Nov | Zineb El Baakili | Ferit Hatip |
+| S6 | 13–20 Nov | Ece Tosun | Yigit Yildiz |
+| S7 | 20–27 Nov | Jiayi Zhang | Ece Tosun |
+| S8 | 27 Nov – 4 Dec | Zineb Elbaakili | Alisher Ortikov |
 
 ## 🔗 Links
 
