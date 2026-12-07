@@ -61,6 +61,10 @@ Earlier APKs: [M2, v0.1.3](https://github.com/AroundTeam2026/AroundApp/releases/
 - **[Sprint Backlog – S6](https://github.com/orgs/AroundTeam2026/projects/1/views/9)**: tasks broken down from user stories, each with an estimate, a priority, and an assignee.
 - **[User research](User-research)**: what venues and explorers told us, and what it changes in the plan.
 
+## 🤖 How we work
+
+- **[The agentic pipeline](Agentic-pipeline)**: how we use AI agents, from the prompt to the merged PR, and how people review what they write.
+
 ## 👥 Team
 
 | Name | GitHub |
