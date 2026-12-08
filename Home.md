@@ -58,7 +58,7 @@ Earlier APKs: [M2, v0.1.3](https://github.com/AroundTeam2026/AroundApp/releases/
 ## 📋 Scrum
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8)**: user stories ordered by priority, with the most important at the top.
-- **[Sprint Backlog – S6](https://github.com/orgs/AroundTeam2026/projects/1/views/9)**: tasks broken down from user stories, each with an estimate, a priority, and an assignee.
+- **[Sprint Backlog – current sprint](https://github.com/orgs/AroundTeam2026/projects/1/views/3)**: tasks broken down from user stories, each with an estimate, a priority, and an assignee.
 - **[User research](User-research)**: what venues and explorers told us, and what it changes in the plan.
 
 ## 🤖 How we work
@@ -91,6 +91,7 @@ Each sprint, the previous Product Owner becomes Scrum Master and a new Product O
 | S6 | 13–20 Nov | Ece Tosun | Yigit Yildiz |
 | S7 | 20–27 Nov | Jiayi Zhang | Ece Tosun |
 | S8 | 27 Nov – 4 Dec | Zineb Elbaakili | Alisher Ortikov |
+| S9 | 4–11 Dec | Yigit Yildiz | Ece Tosun |
 
 ## 🔗 Links
 
