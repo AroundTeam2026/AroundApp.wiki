@@ -39,7 +39,7 @@ The issues go on the [Scrum board](https://github.com/orgs/AroundTeam2026/projec
 
 On top of the board, we follow the sprint on a tracker that [Ferit](https://github.com/ferido1510) built. Its tagline says how to use it: *"Grab a green box, turn it grey, unblock your friends."*
 
-<img src="https://github.com/user-attachments/assets/37449635-9746-4aa2-8b66-d8760e54e9f6" width="700" alt="The sprint tracker in Sprint 9, with the card of #886 open">
+<img src="https://github.com/user-attachments/assets/37449635-9746-4aa2-8b66-d8760e54e9f6" width="1000" alt="The sprint tracker in Sprint 9, with the card of #886 open">
 
 
 - **The grid:** one row per assignee, one column per reviewer. Every issue is a box at the crossing of who does it and who reviews it, so **each issue has its reviewer from the start**. Reviewers are spread so that everyone reviews about as much (the counts under each name). Tasks with no code, such as a bug-bash, go in the **No review** column, and their assignee marks them done.
