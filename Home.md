@@ -65,6 +65,7 @@ Earlier APKs: [M2, v0.1.3](https://github.com/AroundTeam2026/AroundApp/releases/
 
 - **[Development workflow](Development-workflow)**: one task from the sprint tracker to a released APK: branch, tests, PR, CI, SonarCloud, review, merge, deploy and release.
 - **[The agentic pipeline](Agentic-pipeline)**: how we use AI agents, from the prompt to the merged PR, and how people review what they write.
+- **[The hard parts](Hard-parts)**: the Firestore rules and their tests, the Cloud Functions and their manual deploy, and how chats close.
 
 ## 👥 Team
 
