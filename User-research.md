@@ -1,3 +1,5 @@
+<!-- Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com> -->
+
 # User research
 
 What the people Around is for told us, and what each finding changes in our plan.
@@ -157,3 +159,23 @@ Votes were split evenly: 1 h, 6 h, 24 h and 3 days got 2 each.
 - **Today:** the other explorer gets a notification for each new message.
 - **Proposed:** tapping it should open the chat.
 - **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #737 (done), #738 (tapping opens the chat).
+
+## Venue owner: the venue chat (gathered by Yigit, reported on 10 Dec 2026)
+
+The venue owner from 26 Oct tried the chat between a venue and the parties of its approved reservations, which we built after their first feedback.
+
+### 1. The chat and its 24 hours
+
+They liked the chat, and that it stays open for 24 hours after the venue approves a reservation.
+
+- **Today:** the venue and the party message each other for 24 hours after the approval, and the venue lists its open chats.
+- **Proposed:** keep it as it is.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** #863 (done).
+
+### 2. A voice chat
+
+They asked to talk to the party by voice too.
+
+- **Today:** the chat is text only.
+- **Proposed:** nothing: the course ends after this sprint, the text chat already covers what venues need, and voice would need microphone permissions and real-time audio infrastructure.
+- **In the [Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8):** decided not to do, in #888.
