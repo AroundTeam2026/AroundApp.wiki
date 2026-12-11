@@ -95,7 +95,7 @@ Each sprint, the previous Product Owner becomes Scrum Master and a new Product O
 | S5 | 06 - 13 Nov | Zineb El Baakili | Ferit Hatip |
 | S6 | 13–20 Nov | Ece Tosun | Yigit Yildiz |
 | S7 | 20–27 Nov | Jiayi Zhang | Ece Tosun |
-| S8 | 27 Nov – 4 Dec | Zineb Elbaakili | Alisher Ortikov |
+| S8 | 27 Nov – 4 Dec | Zineb El baakili | Alisher Ortikov |
 | S9 | 4–11 Dec | Yigit Yildiz | Ece Tosun |
 
 ## 🔗 Links
