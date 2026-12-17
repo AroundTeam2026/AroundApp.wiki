@@ -127,7 +127,7 @@ Before asking for a review, go through the [PR checklist](https://github.com/Aro
 | Job | What it does |
 |---|---|
 | Format, lint and unit tests | `ktfmtCheck`, `check` (unit tests, lint, no fakes in the APK) |
-| `functions` | Type-checks, builds and tests the Cloud Functions on the Firestore emulator |
+| Cloud Functions | Type-checks, builds and tests the Cloud Functions on the Firestore emulator |
 | Instrumented tests (4 shards) | Boots an Android emulator and the Firebase emulators, and runs the device tests, split over 4 jobs |
 | **CI** | Waits for the others, merges their coverage and uploads it to SonarCloud. It is green only when all of them are, and it is the check `main` requires. |
 

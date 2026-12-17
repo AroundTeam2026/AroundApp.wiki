@@ -78,6 +78,7 @@ An agent can miss a written rule, so we let the build enforce what it can:
 |---|---|
 | Code is formatted | `ktfmtCheck` |
 | No fake ends up in the APK | `checkNoFakesInMain`, part of `./gradlew check` |
+| Only the app container builds repositories | `checkProvidersOnlyInContainer`, part of `./gradlew check` |
 | Dependency versions don't change unnoticed | Gradle's dependency locking |
 | Users only reach the data they may | `FirestoreRulesTest` and `StorageRulesTest`, on the emulators |
 | Nothing reaches `main` unchecked | The `protect-main` ruleset |

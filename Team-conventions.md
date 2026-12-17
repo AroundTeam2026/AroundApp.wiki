@@ -47,6 +47,8 @@ Keep platform UI effects in the appropriate UI layer: for example, the Google ac
 | Unit and device tests | `app/src/testSupport/java` | [FakeAuthRepository][shared-fake] |
 | Production APK | Never `Fake*.kt` in `main` or `debug` | [checkNoFakesInMain][fake-check] enforces the source-set restriction |
 
+Screens and ViewModel factories read their repositories from the `AppContainer` (`LocalAppContainer.current`), never from a `*Provider`, so a test provides a `TestAppContainer` of fakes with `WithAppContainer`. `checkProvidersOnlyInContainer` in `check` enforces it.
+
 The [Gradle source-set configuration][source-sets] compiles `testSupport` into both test source sets. The release APK is a debug build, so `src/debug` is not a place for test fakes.
 
 In [AuthScreenTest][auth-test], the test creates `FakeAuthRepository`, passes it to `AuthViewModel`, and draws the real `AuthScreen` inside `AroundAppTheme`. No second authentication implementation is added to production to support the test.
@@ -105,12 +107,14 @@ For UI changes, the PR checklist requires matching Figma; the PR template asks f
 Instrumented features must also pass `connectedDebugAndroidTest`. Start the Android device/emulator and, for Firebase-backed tests, start Firebase from the repository root in another terminal:
 
 ```sh
-NODE_OPTIONS="--require ./.github/scripts/keep-emulator-connections.cjs" firebase emulators:start
+NODE_OPTIONS="--require ./.github/scripts/keep-emulator-connections.cjs" firebase emulators:start --only auth,firestore,storage --project demo-project
 ```
+
+Keep `--project demo-project`: the tests connect to `demo-project`, and without it the emulators take the production project from `.firebaserc`.
 
 Then run `./gradlew connectedDebugAndroidTest`. See the [README][readme] for setup. Firebase tests call `FirebaseEmulator.connect()` and use the emulators, never the real project. The Gradle task reverses their ports to device `127.0.0.1`; do not replace this with `10.0.2.2`.
 
-Reuse the shared `emulatorClient` and `signInNewUser` helpers for Firestore tests; do not terminate shared clients in `@After`. A rules change needs a test in `FirestoreRulesTest`. A change to `functions/` comes with tests in `functions/test/` and has its own 90 % line and branch bar. These are explicit [AGENTS.md][agents] requirements.
+Reuse the shared `emulatorClient` and `signInNewUser` helpers for Firestore tests; do not terminate shared clients in `@After`. A change to `firestore.rules` needs a test in `FirestoreRulesTest`, and a change to `storage.rules` one in `StorageRulesTest`. A change to `functions/` comes with tests in `functions/test/` and has its own 90 % line and branch bar. These are explicit [AGENTS.md][agents] requirements.
 
 When dependency/plugin versions change in `gradle/libs.versions.toml`, run `./gradlew :app:dependencies --write-locks` and include the changed lockfiles. Do not update dependencies for an unrelated task.
 
