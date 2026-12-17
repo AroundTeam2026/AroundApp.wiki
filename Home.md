@@ -12,8 +12,8 @@ Going out tends to default to the same few places, and newcomers to a city, like
 
 ## 📐 Design — Figma
 
-- **[Figma project – version "M2"](https://www.figma.com/design/9pGpEFlBRBh49Ye6iesVF3/Around-App-Wireframes?version-id=2421036768538038388&node-id=0-1&p=f&t=3XYw7CgOc6cbwZRu-0)**
-  Wireframes, mockups, and the links between mockup screens. Figma asks you to sign in to open a saved version; anyone with the link can view the file.
+- **[Figma file "M3"](https://www.figma.com/design/9pGpEFlBRBh49Ye6iesVF3/M3?node-id=6203-37031)**
+  Wireframes, mockups, and the links between mockup screens. Its "M3 · Screens" page holds the current screens; anyone with the link can view the file.
 
 ## 🏗️ Architecture
 
@@ -36,7 +36,7 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 ### Notifications
 ![Registering the phone, sending notifications, and the permission prompt](https://raw.githubusercontent.com/AroundTeam2026/AroundApp/main/docs/architecture/around-architecture-notifications.png)
 
-- **Last updated:** Sprint 8 ([#891](https://github.com/AroundTeam2026/AroundApp/pull/891))
+- **Last updated:** Sprint 9 ([#1028](https://github.com/AroundTeam2026/AroundApp/pull/1028), [#1045](https://github.com/AroundTeam2026/AroundApp/pull/1045))
 
 **Key flows**
 
@@ -47,6 +47,7 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 - **Venue and quest data:** quests store only their venue's id, and screens read the venue's name from `venues`, so a renamed venue shows up everywhere. A quest has its own location, or else uses the venue's. A venue can edit or archive its quests; once a quest is reserved, its rules stay locked.
 - **Location (sensor):** `LocationRepository` reads the device's current location from the fused location provider. The explorer map uses it to frame nearby quests, venue setup uses it to frame the venue's area, and the completion screen uses it to check the unlock radius.
 - **Offline:** Firestore's offline cache keeps the data the app has loaded readable, and keeps writes made offline until the phone is back online. An offline banner shows over the tabs, and actions that need the server are disabled. A photo proof taken offline goes to `ProofUploadQueue`, and WorkManager uploads it once the phone is online, even after a restart. `RefusedWrites` and `RefusedQuestWrites` remember which of the writes made offline the rules refused, so the screens can say so.
+- **Practice quests:** the last intro page offers the first practice quest of the user's role. It plays on the real screens and their real ViewModels, given a sandbox `AppContainer` that keeps everything in memory, so it never reads or writes Firestore or Storage. See [`docs/tutorials.md`](https://github.com/AroundTeam2026/AroundApp/blob/main/docs/tutorials.md).
 - **Server-side logic:** Cloud Functions in `functions/src` (europe-west1) run when a reservation or a completion changes. They notify the venue or the party through `sendToUser`, which sends a data message with FCM to each of the user's phones. *Later:* functions that check GPS proofs, moderate images, award points and update rankings.
 
 ## 📱 APK — latest
@@ -97,6 +98,7 @@ Each sprint, the previous Product Owner becomes Scrum Master and a new Product O
 | S7 | 20–27 Nov | Jiayi Zhang | Ece Tosun |
 | S8 | 27 Nov – 4 Dec | Zineb El baakili | Alisher Ortikov |
 | S9 | 4–11 Dec | Yigit Yildiz | Ece Tosun |
+| S10 | 11–18 Dec | Ferit Hatip | Vali Gadayev |
 
 ## 🔗 Links
 
