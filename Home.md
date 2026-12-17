@@ -51,12 +51,12 @@ Around follows **MVVM**. Jetpack Compose screens observe ViewModel `StateFlow`s,
 
 ## 📱 APK — latest
 
-- **[Release v0.1.6](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.6)**: built from `main` at the end of Sprint 9, for M3, with the reservation chat between a venue and the party it approved, map filters that also hide the pins they leave out, and the fixes from both APK bug-bashes (#885, #886). A direct download, no account needed.
+- **[Release v0.1.7](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.7)**: built from `main` at the end of Sprint 10, the final release. It adds a practice quest for each role, offered on the last intro page, which plays on a sandbox and touches no real data; map pins grouped where venues overlap, a free-item reward filter and a locate button; and the fixes from the coaches' M3 APK feedback (#1016). A direct download, no account needed.
 - **Use v0.1.5 or later:** since 3 Dec the server stamps a proof's time itself (#758), so earlier versions (v0.1.4, and the M2 APK v0.1.3) can no longer send proofs.
 
 Install it on an Android 9+ phone by opening the APK and allowing installs from your browser or file manager. Registration asks whether you're signing up as an explorer or a venue.
 
-Earlier APKs: [Sprint 8, v0.1.5](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.5) · [M2, v0.1.3](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.3) · [M1, v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1) · [all releases](https://github.com/AroundTeam2026/AroundApp/releases).
+Earlier APKs: [M3, v0.1.6](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.6) · [Sprint 8, v0.1.5](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.5) · [M2, v0.1.3](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.3) · [M1, v0.1.1](https://github.com/AroundTeam2026/AroundApp/releases/tag/v0.1.1) · [all releases](https://github.com/AroundTeam2026/AroundApp/releases).
 ## 📋 Scrum
 
 - **[Product Backlog](https://github.com/orgs/AroundTeam2026/projects/1/views/8)**: user stories ordered by priority, with the most important at the top.
